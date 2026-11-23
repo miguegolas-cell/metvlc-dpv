@@ -1,33 +1,33 @@
 {
   "producto": "DPV Integrado MetVlc",
   "descripcion": "Visor integrado con estaciones seleccionadas de AEMET, AVAMET y Meteoclimatic. Las estaciones sin dato actual se mantienen en gris.",
-  "generado_utc": "2026-11-22T17:51:59.608389+00:00",
+  "generado_utc": "2026-11-23T22:03:53.937820+00:00",
   "modo_sin_datos": "Opción A: si no hay dato actual, la estación aparece como Sin datos.",
   "max_edad_horas_fuente": 12,
   "fuentes": {
     "AEMET": {
-      "actualizada": false,
-      "generado_utc": "2026-11-21T17:36:16.224547+00:00",
-      "edad_horas": 24.26,
-      "features_disponibles": 0
+      "actualizada": true,
+      "generado_utc": "2026-11-23T22:03:51.397916+00:00",
+      "edad_horas": 0.0,
+      "features_disponibles": 43
     },
     "AVAMET": {
       "actualizada": true,
-      "generado_utc": "2026-11-22T17:51:58.462141+00:00",
+      "generado_utc": "2026-11-23T22:03:53.105813+00:00",
       "edad_horas": 0.0,
       "features_disponibles": 73
     },
     "Meteoclimatic": {
       "actualizada": true,
-      "generado_utc": "2026-11-22T17:51:59.550334+00:00",
+      "generado_utc": "2026-11-23T22:03:53.886816+00:00",
       "edad_horas": 0.0,
       "features_disponibles": 50
     }
   },
   "resumen": {
     "total": 77,
-    "con_datos": 49,
-    "sin_datos": 28,
+    "con_datos": 73,
+    "sin_datos": 4,
     "por_fuente": {
       "AVAMET": {
         "total": 26,
@@ -36,8 +36,8 @@
       },
       "AEMET": {
         "total": 24,
-        "con_datos": 0,
-        "sin_datos": 24
+        "con_datos": 24,
+        "sin_datos": 0
       },
       "Meteoclimatic": {
         "total": 27,
