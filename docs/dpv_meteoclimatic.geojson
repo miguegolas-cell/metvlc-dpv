@@ -12,13 +12,13 @@
       },
       "properties": {
         "estacion": "Albaida",
-        "temperatura": 8.7,
-        "humedad": 89.0,
-        "dpv": 0.12,
+        "temperatura": 15.9,
+        "humedad": 66.0,
+        "dpv": 0.61,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046860A"
       }
@@ -34,13 +34,13 @@
       },
       "properties": {
         "estacion": "Albal",
-        "temperatura": 10.1,
-        "humedad": 84.0,
-        "dpv": 0.2,
+        "temperatura": 16.8,
+        "humedad": 73.0,
+        "dpv": 0.52,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046470A"
       }
@@ -56,13 +56,13 @@
       },
       "properties": {
         "estacion": "Albalat de la Ribera",
-        "temperatura": 10.0,
-        "humedad": 88.0,
-        "dpv": 0.15,
+        "temperatura": 17.2,
+        "humedad": 69.0,
+        "dpv": 0.61,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046687A"
       }
@@ -78,13 +78,13 @@
       },
       "properties": {
         "estacion": "Alberic - Nord",
-        "temperatura": 8.1,
-        "humedad": 89.0,
-        "dpv": 0.12,
+        "temperatura": 17.3,
+        "humedad": 67.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046260B"
       }
@@ -100,13 +100,13 @@
       },
       "properties": {
         "estacion": "Almiserà",
-        "temperatura": 9.9,
-        "humedad": 97.0,
-        "dpv": 0.04,
+        "temperatura": 17.6,
+        "humedad": 71.0,
+        "dpv": 0.58,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:00 +0000",
+        "actualizado": "03-12-2026 12:20 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:20:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046726A"
       }
@@ -122,13 +122,13 @@
       },
       "properties": {
         "estacion": "Alzira - La Casella",
-        "temperatura": 10.3,
-        "humedad": 96.0,
-        "dpv": 0.05,
+        "temperatura": 16.7,
+        "humedad": 73.0,
+        "dpv": 0.51,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046600E"
       }
@@ -144,13 +144,13 @@
       },
       "properties": {
         "estacion": "Anna",
-        "temperatura": 6.7,
-        "humedad": 98.0,
-        "dpv": 0.02,
+        "temperatura": 16.3,
+        "humedad": 83.0,
+        "dpv": 0.32,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:46 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:46:14 +0000",
+        "actualizado": "03-12-2026 12:16 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:16:20 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046820A"
       }
@@ -166,13 +166,13 @@
       },
       "properties": {
         "estacion": "Barxeta",
-        "temperatura": 8.6,
-        "humedad": 92.0,
-        "dpv": 0.09,
+        "temperatura": 17.1,
+        "humedad": 63.0,
+        "dpv": 0.72,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046667A"
       }
@@ -188,13 +188,13 @@
       },
       "properties": {
         "estacion": "Benigànim",
-        "temperatura": 9.1,
-        "humedad": 91.0,
-        "dpv": 0.1,
+        "temperatura": 17.3,
+        "humedad": 64.0,
+        "dpv": 0.71,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046830A"
       }
@@ -210,13 +210,13 @@
       },
       "properties": {
         "estacion": "Benimodo",
-        "temperatura": 8.3,
-        "humedad": 97.0,
-        "dpv": 0.03,
+        "temperatura": 16.8,
+        "humedad": 77.0,
+        "dpv": 0.44,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:55 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:55:00 +0000",
+        "actualizado": "03-12-2026 12:26 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:26:02 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046291B"
       }
@@ -232,13 +232,13 @@
       },
       "properties": {
         "estacion": "Bétera - Centro",
-        "temperatura": 10.3,
-        "humedad": 85.0,
-        "dpv": 0.19,
+        "temperatura": 17.1,
+        "humedad": 67.0,
+        "dpv": 0.64,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046117F"
       }
@@ -254,13 +254,13 @@
       },
       "properties": {
         "estacion": "Canals",
-        "temperatura": 8.6,
-        "humedad": 86.0,
-        "dpv": 0.16,
+        "temperatura": 17.2,
+        "humedad": 66.0,
+        "dpv": 0.67,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:00 +0000",
+        "actualizado": "03-12-2026 12:20 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:20:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046650C"
       }
@@ -276,13 +276,13 @@
       },
       "properties": {
         "estacion": "Carcaixent - Muntanyeta",
-        "temperatura": 9.7,
-        "humedad": 95.0,
-        "dpv": 0.06,
+        "temperatura": 17.3,
+        "humedad": 75.0,
+        "dpv": 0.49,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046740D"
       }
@@ -298,13 +298,13 @@
       },
       "properties": {
         "estacion": "casinos",
-        "temperatura": 9.0,
-        "humedad": 82.0,
-        "dpv": 0.21,
+        "temperatura": 16.5,
+        "humedad": 58.0,
+        "dpv": 0.79,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:57 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:57:32 +0000",
+        "actualizado": "03-12-2026 12:27 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:27:25 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046171A"
       }
@@ -320,13 +320,13 @@
       },
       "properties": {
         "estacion": "Castelló",
-        "temperatura": 9.7,
-        "humedad": 85.0,
-        "dpv": 0.18,
+        "temperatura": 17.4,
+        "humedad": 65.0,
+        "dpv": 0.7,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046270B"
       }
@@ -342,13 +342,13 @@
       },
       "properties": {
         "estacion": "Cheste",
-        "temperatura": 9.3,
-        "humedad": 84.0,
-        "dpv": 0.19,
+        "temperatura": 17.0,
+        "humedad": 65.0,
+        "dpv": 0.68,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046380A"
       }
@@ -364,13 +364,13 @@
       },
       "properties": {
         "estacion": "Chiva - Cumbres Calicanto",
-        "temperatura": 10.7,
-        "humedad": 82.0,
-        "dpv": 0.23,
+        "temperatura": 15.6,
+        "humedad": 74.0,
+        "dpv": 0.46,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:57 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:57:16 +0000",
+        "actualizado": "03-12-2026 12:27 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:27:22 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046370G"
       }
@@ -386,13 +386,13 @@
       },
       "properties": {
         "estacion": "Cullera - Dosser",
-        "temperatura": 13.1,
-        "humedad": 80.0,
-        "dpv": 0.3,
+        "temperatura": 15.6,
+        "humedad": 78.0,
+        "dpv": 0.39,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:41 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:41:00 +0000",
+        "actualizado": "03-12-2026 12:11 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:11:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046400D"
       }
@@ -408,13 +408,13 @@
       },
       "properties": {
         "estacion": "El Perelló",
-        "temperatura": 10.8,
-        "humedad": 84.0,
-        "dpv": 0.21,
+        "temperatura": 15.1,
+        "humedad": 74.0,
+        "dpv": 0.45,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046420A"
       }
@@ -430,13 +430,13 @@
       },
       "properties": {
         "estacion": "El Puig de Santa Maria",
-        "temperatura": 10.7,
-        "humedad": 88.0,
-        "dpv": 0.15,
+        "temperatura": 17.3,
+        "humedad": 67.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:38 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:38:00 +0000",
+        "actualizado": "03-12-2026 12:08 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:08:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046540A"
       }
@@ -452,13 +452,13 @@
       },
       "properties": {
         "estacion": "Faura",
-        "temperatura": 13.5,
-        "humedad": 77.0,
-        "dpv": 0.36,
+        "temperatura": 17.6,
+        "humedad": 69.0,
+        "dpv": 0.62,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:39 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:39:00 +0000",
+        "actualizado": "03-12-2026 12:09 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:09:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046512A"
       }
@@ -474,13 +474,13 @@
       },
       "properties": {
         "estacion": "Font de la F. - Carrascal",
-        "temperatura": 5.3,
-        "humedad": 94.0,
-        "dpv": 0.05,
+        "temperatura": 15.5,
+        "humedad": 71.0,
+        "dpv": 0.51,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:35 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:35:00 +0000",
+        "actualizado": "03-12-2026 12:05 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:05:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046630B"
       }
@@ -496,13 +496,13 @@
       },
       "properties": {
         "estacion": "Fontanars dels Alforins",
-        "temperatura": 4.9,
-        "humedad": 95.0,
-        "dpv": 0.04,
+        "temperatura": 13.6,
+        "humedad": 72.0,
+        "dpv": 0.44,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:00 +0000",
+        "actualizado": "03-12-2026 12:05 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:05:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046635B"
       }
@@ -518,13 +518,13 @@
       },
       "properties": {
         "estacion": "Gandia",
-        "temperatura": 11.9,
-        "humedad": 91.0,
-        "dpv": 0.13,
+        "temperatura": 17.6,
+        "humedad": 69.0,
+        "dpv": 0.62,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:27 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:25 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046700B"
       }
@@ -540,13 +540,13 @@
       },
       "properties": {
         "estacion": "Gilet",
-        "temperatura": 10.2,
-        "humedad": 87.0,
-        "dpv": 0.16,
+        "temperatura": 16.9,
+        "humedad": 74.0,
+        "dpv": 0.5,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046149A"
       }
@@ -562,13 +562,13 @@
       },
       "properties": {
         "estacion": "L'Olleria - Ajuntament",
-        "temperatura": 7.8,
-        "humedad": 93.0,
-        "dpv": 0.07,
+        "temperatura": 15.7,
+        "humedad": 71.0,
+        "dpv": 0.52,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:41 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:41:00 +0000",
+        "actualizado": "03-12-2026 12:10 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:10:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046850B"
       }
@@ -584,13 +584,13 @@
       },
       "properties": {
         "estacion": "La Pobla del Duc",
-        "temperatura": 8.8,
-        "humedad": 91.0,
-        "dpv": 0.1,
+        "temperatura": 16.4,
+        "humedad": 68.0,
+        "dpv": 0.6,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:46 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:46:10 +0000",
+        "actualizado": "03-12-2026 12:15 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:15:53 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046840A"
       }
@@ -606,13 +606,13 @@
       },
       "properties": {
         "estacion": "Llíria",
-        "temperatura": 7.8,
-        "humedad": 89.0,
-        "dpv": 0.12,
+        "temperatura": 16.9,
+        "humedad": 66.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046160A"
       }
@@ -628,13 +628,13 @@
       },
       "properties": {
         "estacion": "Massalavés",
-        "temperatura": 8.6,
-        "humedad": 93.0,
-        "dpv": 0.08,
+        "temperatura": 17.3,
+        "humedad": 73.0,
+        "dpv": 0.53,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046292A"
       }
@@ -650,13 +650,13 @@
       },
       "properties": {
         "estacion": "Moixent - Cumbres",
-        "temperatura": 8.1,
-        "humedad": 97.0,
-        "dpv": 0.03,
+        "temperatura": 13.3,
+        "humedad": 75.0,
+        "dpv": 0.38,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046640B"
       }
@@ -672,13 +672,13 @@
       },
       "properties": {
         "estacion": "Montesa",
-        "temperatura": 7.7,
-        "humedad": 89.0,
-        "dpv": 0.12,
+        "temperatura": 15.8,
+        "humedad": 70.0,
+        "dpv": 0.54,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:45 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:45:49 +0000",
+        "actualizado": "03-12-2026 12:15 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:15:35 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046692A"
       }
@@ -694,13 +694,13 @@
       },
       "properties": {
         "estacion": "Oliva Nova",
-        "temperatura": 12.3,
-        "humedad": 84.0,
-        "dpv": 0.23,
+        "temperatura": 16.9,
+        "humedad": 72.0,
+        "dpv": 0.54,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:39 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:39:00 +0000",
+        "actualizado": "03-12-2026 12:09 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:09:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046780B"
       }
@@ -716,13 +716,13 @@
       },
       "properties": {
         "estacion": "Ontinyent - Alba",
-        "temperatura": 7.1,
-        "humedad": 94.0,
-        "dpv": 0.06,
+        "temperatura": 16.0,
+        "humedad": 70.0,
+        "dpv": 0.55,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:00 +0000",
+        "actualizado": "03-12-2026 12:20 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:20:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046870J"
       }
@@ -738,13 +738,13 @@
       },
       "properties": {
         "estacion": "Pedralba - Serretilla",
-        "temperatura": 11.1,
-        "humedad": 79.0,
-        "dpv": 0.28,
+        "temperatura": 17.2,
+        "humedad": 67.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046164C"
       }
@@ -760,15 +760,37 @@
       },
       "properties": {
         "estacion": "Quatretonda",
-        "temperatura": 8.8,
-        "humedad": 93.0,
-        "dpv": 0.08,
+        "temperatura": 16.4,
+        "humedad": 71.0,
+        "dpv": 0.54,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:40 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:40:00 +0000",
+        "actualizado": "03-12-2026 12:10 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:10:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046837A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74,
+          39.12
+        ]
+      },
+      "properties": {
+        "estacion": "Quesa - EcoCampingQuesa",
+        "temperatura": 14.7,
+        "humedad": 73.0,
+        "dpv": 0.45,
+        "nivel": "Bajo",
+        "color": "#2b83ba",
+        "actualizado": "03-12-2026 12:16 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:16:00 +0000",
+        "fuente": "Meteoclimatic",
+        "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046824A"
       }
     },
     {
@@ -782,13 +804,13 @@
       },
       "properties": {
         "estacion": "Sagunt - Port de Sagunt",
-        "temperatura": 12.5,
-        "humedad": 74.0,
-        "dpv": 0.38,
+        "temperatura": 16.5,
+        "humedad": 69.0,
+        "dpv": 0.58,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046520D"
       }
@@ -804,13 +826,13 @@
       },
       "properties": {
         "estacion": "Sueca",
-        "temperatura": 11.3,
-        "humedad": 88.0,
-        "dpv": 0.16,
+        "temperatura": 17.7,
+        "humedad": 69.0,
+        "dpv": 0.63,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:00 +0000",
+        "actualizado": "03-12-2026 12:20 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:20:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046410A"
       }
@@ -826,13 +848,13 @@
       },
       "properties": {
         "estacion": "Tavernes de la Valldigna",
-        "temperatura": 11.9,
-        "humedad": 91.0,
-        "dpv": 0.13,
+        "temperatura": 16.7,
+        "humedad": 73.0,
+        "dpv": 0.51,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:49 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:49:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046115B"
       }
@@ -848,13 +870,13 @@
       },
       "properties": {
         "estacion": "Torrebaja",
-        "temperatura": -0.3,
-        "humedad": 91.0,
-        "dpv": 0.05,
+        "temperatura": 10.7,
+        "humedad": 76.0,
+        "dpv": 0.31,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:45 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:45:00 +0000",
+        "actualizado": "03-12-2026 12:15 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:15:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046143A"
       }
@@ -870,13 +892,13 @@
       },
       "properties": {
         "estacion": "Torrent - Av. Al Vedat",
-        "temperatura": 11.0,
-        "humedad": 84.0,
-        "dpv": 0.21,
+        "temperatura": 16.7,
+        "humedad": 75.0,
+        "dpv": 0.48,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:57 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:57:44 +0000",
+        "actualizado": "03-12-2026 12:27 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:27:50 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046900C"
       }
@@ -892,13 +914,13 @@
       },
       "properties": {
         "estacion": "Tous",
-        "temperatura": 9.4,
-        "humedad": 89.0,
-        "dpv": 0.13,
+        "temperatura": 16.8,
+        "humedad": 74.0,
+        "dpv": 0.5,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:00 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046269A"
       }
@@ -914,13 +936,13 @@
       },
       "properties": {
         "estacion": "Turís - Greenval",
-        "temperatura": 8.0,
-        "humedad": 89.0,
-        "dpv": 0.12,
+        "temperatura": 15.9,
+        "humedad": 73.0,
+        "dpv": 0.49,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:41 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:41:00 +0000",
+        "actualizado": "03-12-2026 12:11 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:11:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046389A"
       }
@@ -936,13 +958,13 @@
       },
       "properties": {
         "estacion": "Valencia - Caravaca",
-        "temperatura": 12.5,
-        "humedad": 73.0,
-        "dpv": 0.39,
+        "temperatura": 17.2,
+        "humedad": 58.0,
+        "dpv": 0.82,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:48 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:48:44 +0000",
+        "actualizado": "03-12-2026 12:18 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:18:43 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046021B"
       }
@@ -958,13 +980,13 @@
       },
       "properties": {
         "estacion": "Vilallonga/Villalonga-Aj.",
-        "temperatura": 9.7,
-        "humedad": 91.0,
-        "dpv": 0.11,
+        "temperatura": 16.8,
+        "humedad": 66.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:37 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:37:00 +0000",
+        "actualizado": "03-12-2026 12:06 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:06:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046720C"
       }
@@ -980,13 +1002,13 @@
       },
       "properties": {
         "estacion": "Vilamarxant - Aj.",
-        "temperatura": 9.3,
-        "humedad": 87.0,
-        "dpv": 0.15,
+        "temperatura": 17.3,
+        "humedad": 67.0,
+        "dpv": 0.65,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:46 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:46:00 +0000",
+        "actualizado": "03-12-2026 12:16 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:16:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046191D"
       }
@@ -1002,13 +1024,13 @@
       },
       "properties": {
         "estacion": "Xàtiva - Ajuntament",
-        "temperatura": 9.4,
-        "humedad": 83.0,
-        "dpv": 0.2,
+        "temperatura": 17.6,
+        "humedad": 62.0,
+        "dpv": 0.76,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:36 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:36:00 +0000",
+        "actualizado": "03-12-2026 12:06 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:06:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046800F"
       }
@@ -1024,13 +1046,13 @@
       },
       "properties": {
         "estacion": "Xeresa",
-        "temperatura": 12.7,
-        "humedad": 87.0,
-        "dpv": 0.19,
+        "temperatura": 16.8,
+        "humedad": 72.0,
+        "dpv": 0.54,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:47 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:47:00 +0000",
+        "actualizado": "03-12-2026 12:17 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:17:00 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046790A"
       }
@@ -1046,13 +1068,13 @@
       },
       "properties": {
         "estacion": "Xirivella",
-        "temperatura": 11.5,
-        "humedad": 81.0,
-        "dpv": 0.26,
+        "temperatura": 18.8,
+        "humedad": 57.0,
+        "dpv": 0.93,
         "nivel": "Bajo",
         "color": "#2b83ba",
-        "actualizado": "02-12-2026 07:50 UTC",
-        "pubDate": "Wed, 02 Dec 2026 07:50:26 +0000",
+        "actualizado": "03-12-2026 12:20 UTC",
+        "pubDate": "Thu, 03 Dec 2026 12:20:24 +0000",
         "fuente": "Meteoclimatic",
         "url": "http://www.meteoclimatic.net/perfil/ESPVA4600000046950B"
       }
